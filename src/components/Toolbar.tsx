@@ -31,6 +31,7 @@ import {
   type ViewMode,
 } from '../types/browser';
 import { FindBar } from './FindBar';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface ToolbarProps {
   tabs: BrowserTab[];
@@ -238,8 +239,9 @@ export function Toolbar({
           </button>
         </div>
 
-        {/* Right: Smart Find Toggle & Side-by-Side Split View */}
+        {/* Right: Install App, Smart Find Toggle & Side-by-Side Split View */}
         <div className="flex items-center gap-1.5 shrink-0">
+          <PWAInstallButton />
           {activeTab.url && (
             <button
               type="button"

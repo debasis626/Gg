@@ -6,6 +6,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Columns2, Minimize2, Monitor, RefreshCw, Search } from 'lucide-react';
 import { DesktopViewport } from './components/DesktopViewport';
+import { OfflineIndicator } from './components/PWAInstallButton';
 import { SideRail } from './components/SideRail';
 import { Toolbar } from './components/Toolbar';
 import {
@@ -781,6 +782,7 @@ export default function App() {
           )}
         </main>
       </div>
+      <OfflineIndicator />
     </div>
   );
 }
